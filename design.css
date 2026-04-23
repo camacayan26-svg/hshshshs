@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+    color: #ffffff;
+    
+}
+body
+{
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+body h1{
+    color: #0A192F;
+    background-color: #F5F7FA;
+    
+}
+
+.images
+{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    transition: transform 0.3s ease-in-out;
+}
+.images:hover
+{
+  transform: scale(1.1);  
+}
+.information
+{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+}
+.officers
+{
+    margin: 10px;
+    align-items: center;
+}
+
+.officers-name{
+    color: darkgray;
+    font-family: inter;
+}
